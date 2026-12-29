@@ -26,8 +26,9 @@ To turn off a piece of `RetroNova`, set it to `false` at the top of `RetroNova.a
 | --- | --- |
 | `NovaAmmo` | Starburst that loses its rays as you fire |
 | `ChainAmmo` | Chaingun panel that throws a brass casing for every shot |
+| `AmmoHud` | A colored bar for each ammo type you carry (an earlier one) |
 
-Pick one ammo HUD: `Eclipse`, `NovaAmmo` or `ChainAmmo`.
+Pick one ammo HUD: `Eclipse`, `NovaAmmo`, `ChainAmmo` or `AmmoHud`.
 
 ## Install
 
@@ -35,7 +36,7 @@ Pick one ammo HUD: `Eclipse`, `NovaAmmo` or `ChainAmmo`.
 2. Take out other HUDs that show the same things.
 3. Press K in the game and untick the default HUDs these replace.
 
-Tested in a private match with light armor. Not tested yet on an online server.
+Tested in a private match with light armor, except `AmmoHud`, which has not been retested. Not tested yet on an online server.
 
 ## Credits
 
