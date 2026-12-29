@@ -1,1 +1,43 @@
 # t1-config-stuff
+
+HUDs for Starsiege: Tribes 1.40.
+
+## Retro Nova (full set)
+
+These four go together:
+
+| Folder | What it shows |
+| --- | --- |
+| `Eclipse` | Ammo and energy ring |
+| `Rack` | Weapon list with ammo counts |
+| `Vitals` | Armor and energy bars |
+| `RetroNova` | Score, clock, flags, speed, flag news, kill ring, death screen |
+
+`Vitals` has two styles. Type one in the console and the game remembers it:
+
+- `Vitals::Style("wings");` puts the bars on either side of the ring
+- `Vitals::Style("stack");` puts both bars in the bottom left corner
+
+To turn off a piece of `RetroNova`, set it to `false` at the top of `RetroNova.acs.cs`.
+
+## Other ammo HUDs
+
+| Folder | What it shows |
+| --- | --- |
+| `NovaAmmo` | Starburst that loses its rays as you fire |
+| `ChainAmmo` | Chaingun panel that throws a brass casing for every shot |
+
+Pick one ammo HUD: `Eclipse`, `NovaAmmo` or `ChainAmmo`.
+
+## Install
+
+1. Copy the folders you want from `Modules` into `config\Modules` in your Tribes folder.
+2. Take out other HUDs that show the same things.
+3. Press K in the game and untick the default HUDs these replace.
+
+Tested in a private match with light armor. Not tested yet on an online server.
+
+## Credits
+
+- The weapon icons in `Rack` come from an HD weapon icon pack. The author is unknown, and the MIT license here does not cover them. If they are yours, open an issue to be credited or have them removed.
+- The lettering is Chakra Petch, under the SIL Open Font License (`Modules/ChainAmmo/OFL.txt`).
