@@ -30,13 +30,27 @@ To turn off a piece of `RetroNova`, set it to `false` at the top of `RetroNova.a
 
 Pick one ammo HUD: `Eclipse`, `NovaAmmo`, `ChainAmmo` or `AmmoHud`.
 
+## Effects and speed HUDs
+
+| Folder | What it does | See it from the console |
+| --- | --- | --- |
+| `MidAirFX` | Shockwave on your crosshair when you land a mid-air | `MidAir::Show(30);` |
+| `FlagBlow` | Big celebration when a flag is captured | `FlagBlow::Show("g", "PlayerName");` |
+| `FlagFrame` | Lightning around the screen while you carry the flag | `FlagFrame::Start();` and `FlagFrame::Stop();` |
+| `MatchIntro` | The two teams fly in and clash at the countdown | `MatchIntro::Show();` |
+| `MapTitle` | Movie style map name when a map starts | `MapTitle::Show();` |
+| `SpeedTrace` | Graph of your speed over the last 10 seconds | |
+| `OdoHud` | Speed on rolling wheels, like a car's odometer | |
+
+These have not been tested all together. `MapTitle` may cover `MatchIntro` if the countdown starts while it is showing.
+
 ## Install
 
 1. Copy the folders you want from `Modules` into `config\Modules` in your Tribes folder.
 2. Take out other HUDs that show the same things.
 3. Press K in the game and untick the default HUDs these replace.
 
-Tested in a private match with light armor, except `AmmoHud`, which has not been retested. Not tested yet on an online server.
+The Retro Nova set, `NovaAmmo` and `ChainAmmo` were tested in a private match with light armor. `AmmoHud` and the effects are earlier work and have not been retested. Not tested yet on an online server.
 
 ## Credits
 
